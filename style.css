@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Philosopher", sans-serif;
+}
+
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+ul li{
+    list-style: none;
+}
+
+header{
+    padding: 15px 0;
+    background: black;
+    color: white;
+}
+
+.header__container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__logo img{
+    width: 80px;
+}
+
+.header__list,
+.header__left{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.header__btn{
+    padding: 10px 20px;
+    background: orangered;
+    color: white;
+    border: 1px solid orangered;
+    border-radius: 5px;
+    font-weight: 800;
+}
+
+.hero__container{
+display: grid;
+grid-template-columns: 1fr 1fr;
+}
+.container{
+    align-items: center;
+}
+.hero__title{
+font-size: 50px;
+gap: 8px;
+}
+.hero__text{
+padding: 42px 0 52px;
+}
+.hero__buttons{
+    display: flex;
+    gap: 50px;
+   
+}
+.hero_btn{
+    background:orangered ;
+    border: 1px solid orangered;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+     padding: 15px 20px;
+}
+.hero_btn:hover{
+ background: white;
+ color: orangered;
+}
+.hero2__container{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero__left2 img{
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  display: block;
+}
+
+.hero__right2{
+  width: 100%;
+}
+
+.hero__title2{
+  font-size: 50px;
+  margin: 15px 0;
+}
+
+.hero__text2{
+  padding: 20px 0;
+  line-height: 1.6;
+}
+
+.color{
+  color: orangered;
+}
+
+.hero__buttons2{
+  display: flex;
+  gap: 20px;
+  
+}
+
+.hero_btn2{
+  background: orangered;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 15px 25px;
+  cursor: pointer;
+}
+
+.menu__container{
+  justify-content: center;
+  align-items: center;
+}
+
+#menu{
+  padding: 30px 0;
+}
+
+.menu__name{
+text-align: center;
+color: orangered;
+
+}
+
+.menu__title{
+  font-size: 31px;
+  text-align: center;
+  padding: 10px 0 25px;
+}
+
+.menu__text{
+  text-align: center;
+  max-width: 740px;
+  margin: 0 auto;
+}
+
+.menu__products{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+  padding: 20px 0;
+}
+
+.menu__card{
+  border: 1px solid gray;
+}
+.menu__card img{
+  width: 100%;
+  border-radius: 70px 0 70px 0;
+}
+
+.menu__card-infos{
+  padding: 25px;
+}
+
+.menu.card-top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu__card-text{
+  padding: 20px 0;
+  color: black;
+}
+
+.menu__card-stas{
+  display: flex;
+  gap: 10px;
+}
+
+.fa-solid{
+  color: orange;
+}
+
+ul li{
+  list-style: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.footer {
+    background: #1f1f23;
+    padding: 60px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    min-width: 180px;
+}
+
+.logo img {
+    width: 70px;
+    margin-bottom: 20px;
+}
+
+.footer-column h3 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.footer-column p,
+.footer-column a {
+    color: #bdbdbd;
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column a:hover {
+    color:orange;
+}
+
+.social {
+    margin-top: 20px;
+}
+
+.social a {
+    font-size: 24px;
+}
+
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
